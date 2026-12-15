@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+config.json
+.env
+.env.*
+!.env.example
+.github/modernize/.runtime/
